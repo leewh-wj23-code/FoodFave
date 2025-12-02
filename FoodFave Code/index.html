@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="header">
+    <a class="logo" href="index.html">
+      <span class="logo-text">FoodFave</span>
+    </a>
+    
+    <div class="menu-toggle" id="mobile-menu">
+      <span class="bar"></span>
+      <span class="bar"></span>
+      <span class="bar"></span>
+    </div>
+
+    <nav class="header-right" id="nav-list">
+      <a class="active" href="index.html">Home</a>
+      <a href="About.html">About</a> 
+      <a href="recommendations.html">Recommendations</a>
+      <a href="Favorites.html">Favorites</a>
+      <a href="Contact.html">Contact</a>
+    </nav>
+  </header>
+
+<div class="slideshow-container">
+
+    <!--Slide 1-->
+    <div class="mySlides fade">
+        <img src="images/slide1.jpg" style="width:100%" alt="Malaysian food collage">
+        <div class="slide-content">
+            <h2>Discover Malaysia's<br><span class="text-highlight">Best Food Spots</span></h2>
+            <p>Handpicked recommendations verified through Xiaohongshu disoveries and Google Reviews. Your trusted guided to authentic Malaysian dining experiences.</p>
+
+            <div class="btn-group">
+                <a href="recommendations.html" class="btn">Explore Recommendations</a>
+                <a href="About.html" class="btn btn-outline">Learn More</a>
+            </div>
+        </div>
+    </div>
+
+    <!--Slide 2-->
+    <div class="mySlides fade">
+        <img src="images/slide2.jpg" style="width:100%" alt="Restaurant interior">
+        <div class="slide-content">
+            <h2>Triple-Verified<br><span class="text-highlight">Quality Guarantee</span></h2>
+            <p>Every recommendation goes through our strict 3-step verfication: Xiaohongshu discovery, Google Reviews validation and personal visits by our team.</p>
+
+            <div class="btn-group">
+                <a href="recommendations.html" class="btn">Explore Recommendations</a>
+                <a href="About.html" class="btn btn-outline">Learn More</a>
+            </div>
+        </div>
+    </div>
+
+    <!--Slide 3-->
+    <div class="mySlides fade">
+        <img src="images/slide3.jpg" style="width:100%" alt="Food rating stars">
+        <div class="slide-content">
+            <h2>300+ Reviews<br><span class="text-highlight">4.5+ Star Rating</span></h2>
+            <p>Only restaurants meeting our strict criteria make it to FoodFave. Minimum 300 Google Reviews with 4.5+ star average rating guaranteed.</p>
+
+            <div class="btn-group">
+                <a href="recommendations.html" class="btn">Explore Recommendations</a>
+                <a href="About.html" class="btn btn-outline">Learn More</a>
+            </div>
+        </div>
+    </div>
+
+    <!--Slide Button-->
+    <a class="prev" onclick="plusSlides(-1)">❮</a>
+    <a class="next" onclick="plusSlides(1)">❯</a>
+
+    <!--Dots-->
+    <div class="dots">
+        <span class="dot" onclick="currentSlide(1)"></span>
+        <span class="dot" onclick="currentSlide(2)"></span>
+        <span class="dot" onclick="currentSlide(3)"></span>
+    </div>
+</div>
+
+<div class="feature-section">
+    <div class="feature-header" style="width: 100%; text-align: center; margin-bottom: 40px;">
+      <h2 class="section-title">Why Trust FoodFave?</h2>
+      <p class="section-sub">Triple-verified dining experiences you can rely on</p>
+    </div>
+    <!--Card 1-->
+    <div class="feature-card">
+        <div class="feature-inner">
+            <div class="feature-front">
+                <div class="icon" aria-hidden="true">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" fill="currentColor"><path d="M44.81 19.758c0.004 0.032 0.02 0.04 0.14 0.038h1.45a1.594 1.594 0 0 0 1.56 -1.944 1.588 1.588 0 0 0 -1.768 -1.236 1.59 1.59 0 0 0 -1.384 1.588c0 0.202 -0.004 1.332 0.002 1.554zm-23.018 9.616c-0.406 0.002 -2.706 0.008 -3.37 0.006a5.056 5.056 0 0 1 -1.532 -0.252 0.05 0.05 0 0 0 -0.06 0.028L15.4 32.254a0.05 0.05 0 0 0 0.02 0.064c0.222 0.12 0.672 0.248 0.99 0.248 1.32 0.02 2.64 0.004 3.962 0 0.02 0 0.04 -0.012 0.046 -0.03l1.424 -3.09a0.05 0.05 0 0 0 -0.048 -0.072zM0.954 19.82c-0.142 0 -0.152 0.004 -0.152 0.02a1.668 1.668 0 0 0 -0.02 0.16c-0.054 0.794 -0.076 0.99 -0.468 6.12 -0.024 0.48 -0.068 0.778 -0.27 1.214 -0.052 0.114 -0.066 0.084 0.006 0.224 0.092 0.184 1.362 3.046 1.574 3.48 0.016 0.03 0.022 0.04 0.034 0.04 0.016 0 0.066 -0.052 0.094 -0.088 0.294 -0.374 0.536 -0.782 0.742 -1.212 0.612 -1.27 0.88 -2.65 0.972 -3.412 0.028 -0.22 0.042 -0.44 0.06 -0.66l0.408 -5.232 0.044 -0.586c0.006 -0.058 0 -0.066 -0.06 -0.068zm14.406 7.514a2.854 2.854 0 0 1 -0.27 -1.214c-0.008 -0.168 -0.062 -0.78 -0.47 -6.12a0.886 0.886 0 0 0 -0.02 -0.164c-0.008 -0.022 -0.104 -0.016 -0.152 -0.016h-2.96c-0.06 0.002 -0.068 0.01 -0.06 0.068l0.042 0.586c0.152 1.964 0.306 3.928 0.466 5.892 0.1 0.8 0.372 2.17 0.974 3.412 0.206 0.43 0.446 0.838 0.74 1.212 0.03 0.036 0.074 0.102 0.096 0.098 0.04 -0.006 1.484 -3.284 1.608 -3.53 0.072 -0.14 0.06 -0.11 0.006 -0.224zm7.722 -1.826h-1.744a0.252 0.252 0 0 1 -0.232 -0.356l2.356 -5.25a0.05 0.05 0 0 0 -0.046 -0.07l-2.636 -0.006a0.296 0.296 0 0 1 -0.27 -0.42l1.752 -3.908a0.05 0.05 0 0 0 -0.046 -0.07h-3.12c-0.02 0 -0.04 0.012 -0.048 0.03l-1.852 4.136c-0.17 0.338 -0.628 1.268 -0.798 1.876a1.068 1.068 0 0 0 -0.04 0.382 0.92 0.92 0 0 0 0.46 0.756 1.962 1.962 0 0 0 0.92 0.238h1.18c0.082 0 -1.376 2.964 -1.668 3.944a1.06 1.06 0 0 0 -0.046 0.344 0.93 0.93 0 0 0 0.46 0.796c0.3 0.184 0.684 0.24 0.95 0.24l3.32 -0.002c0.02 0 0.04 -0.012 0.046 -0.03l1.15 -2.56a0.05 0.05 0 0 0 -0.048 -0.07zm-13.86 -9.874H6.2a0.064 0.064 0 0 0 -0.068 0.066c0 2.096 -0.02 5.59 -0.02 13.658 0 0.576 -0.538 0.524 -0.56 0.524h-1.48c-0.08 0.002 -0.088 0.008 -0.08 0.094 0.002 0.074 0.93 2.128 1.11 2.526 0.02 0.04 0.06 0.066 0.102 0.066 0.314 0.006 1.534 0.018 1.876 -0.028 0.306 -0.04 0.6 -0.12 0.876 -0.264 0.6 -0.312 0.98 -0.838 1.19 -1.53 0.104 -0.344 0.15 -0.706 0.15 -1.066 0.004 -4.66 0 -9.32 -0.014 -13.982a0.064 0.064 0 0 0 -0.064 -0.064zm23.568 13.792c0 -0.028 -0.02 -0.042 -0.048 -0.044h-2.93c-0.096 -0.002 -0.098 -0.004 -0.1 -0.098v-9.32c0 -0.144 -0.01 -0.14 0.14 -0.14h1.726c0.16 0 0.15 0.008 0.15 -0.148V16.786c0 -0.164 0.012 -0.152 -0.16 -0.152h-7c-0.128 0 -0.15 -0.012 -0.15 0.146v2.89c0 0.166 -0.012 0.154 0.16 0.154h1.708c0.15 0 0.14 -0.008 0.14 0.14v9.248c0 0.19 0.016 0.168 -0.17 0.168 -0.74 0 -2.22 -0.004 -2.608 0 -0.096 0.002 -0.12 0.06 -0.12 0.06l-1.394 3.038s-0.028 0.05 -0.016 0.072c0.012 0.02 0.026 0.016 0.116 0.016 3.496 0.006 6.99 0.004 10.486 0.004 0.06 -0.002 0.068 -0.012 0.07 -0.066v-3.078zm8.354 -6.86c0 0.026 -0.014 0.046 -0.04 0.048 -0.692 0.012 -1.384 0.008 -2.074 0.008 -0.028 -0.004 -0.044 -0.02 -0.044 -0.048 -0.01 -0.868 -0.014 -1.738 -0.02 -2.606 0 -0.144 -0.012 -0.142 0.14 -0.14l1.466 -0.006c0.082 0 0.162 0.004 0.24 0.03 0.186 0.05 0.32 0.214 0.33 0.408 0.012 0.862 0.004 2.306 0.002 2.306zm5.34 0.488a3.906 3.906 0 0 0 -1.766 -0.444h-0.36c-0.08 -0.002 -0.08 -0.006 -0.084 -0.08V20.42c0 -0.264 -0.014 -0.526 -0.05 -0.788a3.646 3.646 0 0 0 -0.306 -1.06 3.066 3.066 0 0 0 -1.354 -1.42 4.334 4.334 0 0 0 -2 -0.516c-0.306 -0.006 -1.134 0 -1.44 0 -0.14 0 -0.136 0.008 -0.136 -0.13V15.52c0 -0.062 -0.02 -0.082 -0.092 -0.078H35.86s-0.032 0 -0.046 0.014c-0.012 0.012 -0.016 0.024 -0.016 0.046v1.092c-0.016 0.072 -0.114 0.03 -0.164 0.044h-1.9c-0.044 0.004 -0.056 0.016 -0.06 0.064v2.962c0 0.18 -0.008 0.164 0.164 0.164h1.826c0.164 0 0.144 0.256 0.144 0.256v2.296s0.006 0.234 -0.12 0.234h-2.964c-0.136 0 -0.12 0.164 -0.12 0.164v2.89s-0.02 0.136 0.128 0.136h2.914c0.164 0 0.152 -0.012 0.152 0.158v6.45c0 0.176 -0.014 0.162 0.164 0.162h2.86c0.18 0 0.164 0.014 0.164 -0.16v-6.54c0 -0.058 0.012 -0.07 0.066 -0.07l4.646 -0.006c0.196 0 0.382 0.04 0.56 0.122a0.92 0.92 0 0 1 0.548 0.814c0.016 0.79 0.006 1.58 0.006 2.37 0 0.518 -0.214 0.734 -0.66 0.734h-2.436c-0.046 0.004 -0.058 0.016 -0.056 0.066 0.368 0.874 0.748 1.742 1.14 2.606a0.09 0.09 0 0 0 0.08 0.052c0.34 0.01 0.68 0.004 1.02 0.006 0.3 -0.004 1.034 0.008 1.332 -0.02a4.06 4.06 0 0 0 0.816 -0.15c1.18 -0.36 1.95 -1.396 1.952 -2.626v-3.962c0 -0.256 -0.02 -0.508 -0.068 -0.76 0 0.156 -0.058 -1.282 -1.448 -1.996z"></path></svg>
+                </div>
+                <h3>Xiaohongshu Discovery</h3>
+            </div>
+            <div class="feature-back">
+                <h3>Xiaohongshu Discovery</h3>
+                <p>Found through authentic user experiences and recommendations on Xiaohongshu platform.</p>
+            </div>
+        </div>
+    </div>
+
+
+    <!--Card 2-->
+    <div class="feature-card">
+        <div class="feature-inner">
+            <div class="feature-front">
+                <div class="icon" aria-hidden="true">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+        <path fill="#FFC107" d="M43.611,20.083H42V20H24v8h11.303c-1.649,4.657-6.08,8-11.303,8c-6.627,0-12-5.373-12-12c0-6.627,5.373-12,12-12c3.059,0,5.842,1.154,7.961,3.039l5.657-5.657C34.046,6.053,29.268,4,24,4C12.955,4,4,12.955,4,24c0,11.045,8.955,20,20,20c11.045,0,20-8.955,20-20C44,22.659,43.862,21.35,43.611,20.083z"></path>
+        <path fill="#FF3D00" d="M6.306,14.691l6.571,4.819C14.655,15.108,18.961,12,24,12c3.059,0,5.842,1.154,7.961,3.039l5.657-5.657C34.046,6.053,29.268,4,24,4C16.318,4,9.656,8.337,6.306,14.691z"></path>
+        <path fill="#4CAF50" d="M24,44c5.166,0,9.86-1.977,13.409-5.192l-6.19-5.238C29.211,35.091,26.715,36,24,36c-5.202,0-9.619-3.317-11.283-7.946l-6.522,5.025C9.505,39.556,16.227,44,24,44z"></path>
+        <path fill="#1976D2" d="M43.611,20.083H42V20H24v8h11.303c-0.792,2.237-2.231,4.166-4.087,5.571c0.001-0.001,0.002-0.001,0.003-0.002l6.19,5.238C36.971,39.205,44,34,44,24C44,22.659,43.862,21.35,43.611,20.083z"></path>
+    </svg>
+                </div>
+                <h3>Google Reviews Verified</h3>
+            </div>
+            <div class="feature-back">
+                <h3>Google Reviews Verified</h3>
+                <p>Cross-verified with Google Reviews ratings of 4.5+ stars and 300+ reviews minimum.</p>
+            </div>
+        </div>
+    </div>
+
+
+    <!--Card 3-->
+    <div class="feature-card">
+        <div class="feature-inner">
+            <div class="feature-front">
+                <div class="icon" aria-hidden="true">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" fill="currentColor" viewBox="0 0 256 256"><path d="M128,16a88.1,88.1,0,0,0-88,88c0,75.3,80,132.17,83.41,134.55a8,8,0,0,0,9.18,0C136,236.17,216,179.3,216,104A88.1,88.1,0,0,0,128,16Zm0,56a32,32,0,1,1-32,32A32,32,0,0,1,128,72Z"></path></svg>
+                </div>
+                <h3>Personal Visit</h3>
+            </div>
+            <div class="feature-back">
+                <h3>Personal Visit</h3>
+                <p>Personally visited and tested to provide you with honest insights and visit tips.</p>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+<!--Recommendation page-->
+<section class="recommend-section">
+
+    <h2 class="rec-title">Featured Recommendations</h2>
+    <p class="rec-subtitle">Our top picks for authentic Malaysian dining experiences</p>
+
+    <div class="rec-container">
+
+        <div class="rec-card" data-id="kl-1">
+    <div class="rec-img-wrapper">
+        <img src="images/rec1.jpg" class="rec-img" alt="Yut Kee">
+        <span class="badge"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg> Verified</span>
+        <button class="heart-btn"><svg class="heart-icon empty" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg><svg class="heart-icon filled" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg></button>
+        <div class="quick-view-overlay"><button class="quick-view-btn">Quick View</button></div>
+    </div>
+    <div class="rec-content">
+        <div class="rec-header"><h3>Restoran Yut Kee</h3><span class="rating"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg> 4.6</span></div>
+        <div class="meta-row"><span class="meta-item">Kuala Lumpur</span><span class="meta-divider">•</span><span class="meta-item">Hainanese</span></div>
+        <p class="desc">Legendary kopitiam serving authentic Hainanese chicken chop since 1928.</p>
+        <div class="price-row"><span class="price">RM 15-25</span><button class="details-btn">View Details</button></div>
+    </div>
+</div>
+
+<div class="rec-card" data-id="kl-2">
+    <div class="rec-img-wrapper">
+        <img src="images/rec2.jpg" class="rec-img" alt="Village Park">
+        <span class="badge"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg> Verified</span>
+        <button class="heart-btn"><svg class="heart-icon empty" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg><svg class="heart-icon filled" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg></button>
+        <div class="quick-view-overlay"><button class="quick-view-btn">Quick View</button></div>
+    </div>
+    <div class="rec-content">
+        <div class="rec-header"><h3>Village Park Nasi Lemak</h3><span class="rating"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg> 4.8</span></div>
+        <div class="meta-row"><span class="meta-item">Kuala Lumpur</span><span class="meta-divider">•</span><span class="meta-item">Malay</span></div>
+        <p class="desc">Famous for its crispy fried chicken and fragrant Nasi Lemak.</p>
+        <div class="price-row"><span class="price">RM 12-20</span><button class="details-btn">View Details</button></div>
+    </div>
+</div>
+
+<div class="rec-card" data-id="kl-5">
+    <div class="rec-img-wrapper">
+        <img src="images/rec5.jpg" class="rec-img" alt="Troika Sky Dining">
+        <span class="badge"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg> Verified</span>
+        <button class="heart-btn"><svg class="heart-icon empty" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg><svg class="heart-icon filled" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg></button>
+        <div class="quick-view-overlay"><button class="quick-view-btn">Quick View</button></div>
+    </div>
+    <div class="rec-content">
+        <div class="rec-header"><h3>Troika Sky Dining</h3><span class="rating"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg> 4.9</span></div>
+        <div class="meta-row"><span class="meta-item">Kuala Lumpur</span><span class="meta-divider">•</span><span class="meta-item">Western</span></div>
+        <p class="desc">Breathtaking views of KLCC coupled with exquisite Western cuisine.</p>
+        <div class="price-row"><span class="price">RM 100+</span><button class="details-btn">View Details</button></div>
+    </div>
+</div>
+</div>
+
+    </div>
+
+    <div class="home-actions">
+        <a href="recommendations.html" class="view-all">View All Recommendations</a>
+    </div>
+</section>
+
+<section class="cta-section">
+    <div class="cta-content">
+        <h2>Ready to Discover Amazing Food?</h2>
+        <p>Join thousands of food lovers who trust FoodFave for their dining adventures across Malaysia.</p>
+        <div class="cta-buttons">
+            <a href="recommendations.html" class="cta-btn-primary">Start Exploring</a>
+            <a href="Contact.html" class="cta-btn-outline">Get In Touch</a>
+        </div>
+    </div>
+</section>
+
+<footer class="footer" id="contact">
+  <div class="footer-container">
+    
+    <div class="footer-col footer-brand">
+      <h3>FoodFave</h3>
+      <p>Discover Malaysia's best handpicked food and beverage spots. Verified recommendations from Xiaohongshu with Google Reviews proof for authentic dining experiences.</p>
+      <div class="social-links">
+        <a href="#" class="social-icon" aria-label="Facebook">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z"/></svg>
+        </a>
+        <a href="#" class="social-icon" aria-label="Instagram">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+        </a>
+        <a href="#" class="social-icon" aria-label="X">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="footer-col footer-links">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="About.html">About Us</a></li>
+        <li><a href="recommendations.html">Recommendations</a></li>
+        <li><a href="Contact.html">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col footer-contact">
+      <h4>Contact</h4>
+      <div class="contact-item">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M0 3v18h24v-18h-24zm21.518 2l-9.518 7.713-9.518-7.713h19.036zm-19.518 14v-11.817l10 8.104 10-8.104v11.817h-20z"/></svg>
+        <span>hello@foodfave.com</span>
+      </div>
+      <div class="contact-item">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 0c-4.198 0-8 3.403-8 7.602 0 4.198 3.469 9.21 8 16.398 4.531-7.188 8-12.2 8-16.398 0-4.199-3.801-7.602-8-7.602zm0 11c-1.657 0-3-1.343-3-3s1.343-3 3-3 3 1.343 3 3-1.343 3-3 3z"/></svg>
+        <span>Malaysia</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <span>© 2024 FoodFave. All rights reserved.</span>
+    <span>Website Builder</span>
+  </div>
+</footer>
+
+</section>
+
+<div id="rec-modal" class="modal-overlay">
+    <div class="modal-content">
+        <button class="modal-close-btn" onclick="closeModal()">&times;</button>
+        
+        <div class="modal-body">
+            <div class="modal-img-wrapper">
+                <img id="m-img" src="" alt="Food Image">
+                <div class="modal-badge">Verified</div>
+            </div>
+
+            <div class="modal-info">
+                <div class="modal-header-row">
+                    <h2 id="m-title">Restaurant Name</h2>
+                    <span class="modal-rating">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="#f39c12"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        <span id="m-rating">0.0</span>
+                    </span>
+                </div>
+
+                <div class="modal-tags" id="m-tags">
+                    </div>
+
+                <p id="m-desc" class="modal-desc">Description goes here...</p>
+
+                <hr class="modal-divider">
+
+                <div class="modal-detail-item">
+                    <span class="detail-icon">🍽️</span>
+                    <div>
+                        <span class="detail-label">Must Try Dish</span>
+                        <div id="m-dish" class="detail-text">Dish Name</div>
+                    </div>
+                </div>
+
+                <div class="modal-detail-item">
+                    <span class="detail-icon">🕒</span>
+                    <div>
+                        <span class="detail-label">Opening Hours</span>
+                        <div id="m-hours" class="detail-text">10:00 AM - 10:00 PM</div>
+                    </div>
+                </div>
+
+                <div class="modal-detail-item">
+                    <span class="detail-icon">📍</span>
+                    <div style="flex:1;">
+                        <span class="detail-label">Address</span>
+                        <div id="m-address" class="detail-text">Address line goes here...</div>
+                    </div>
+                    <button class="action-btn copy-btn" onclick="copyAddress()" title="Copy Address">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+                    </button>
+                </div>
+
+                <button class="share-full-btn" onclick="shareRestaurant()">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line></svg>
+                    Share with Friends
+                </button>
+
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

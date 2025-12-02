@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Recommendations — FoodFave</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <a class="logo" href="index.html">
+      <span class="logo-text">FoodFave</span>
+    </a>
+    
+    <div class="menu-toggle" id="mobile-menu">
+      <span class="bar"></span>
+      <span class="bar"></span>
+      <span class="bar"></span>
+    </div>
+
+    <nav class="header-right" id="nav-list">
+      <a href="index.html">Home</a>
+      <a href="About.html">About</a> 
+      <a class="active" href="recommendations.html">Recommendations</a>
+      <a href="Favorites.html">Favorites</a>
+      <a href="Contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="parallax-hero rec-hero-bg">
+      <div class="hero-content">
+          <h1 class="hero-title">
+              Verified <span class="highlight">Recommendations</span>
+          </h1>
+          <h2 class="hero-subtitle">
+              Triple-verified dining experiences from Xiaohongshu, Google Reviews, and personal visits
+          </h2>
+      </div>
+    </section>
+
+    <section class="sticky-toolbar-wrapper">
+      <div class="search-pill">
+        
+        <div class="pill-search-box">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color:#666"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+          <input type="text" placeholder="Search..." class="pill-input">
+        </div>
+
+        <div class="pill-divider"></div>
+
+        <div class="pill-filters">
+          
+          <div class="dropdown-item">
+            <button class="dropdown-btn-pill">Location ▾</button>
+            <div class="dropdown-menu">
+              <label><input type="checkbox"> Kuala Lumpur</label>
+              <label><input type="checkbox"> Petaling Jaya</label>
+              <label><input type="checkbox"> Putrajaya</label>
+            </div>
+          </div>
+
+          <div class="dropdown-item">
+            <button class="dropdown-btn-pill">Cuisine ▾</button>
+            <div class="dropdown-menu">
+              <label><input type="checkbox"> Chinese</label>
+              <label><input type="checkbox"> Malay</label>
+              <label><input type="checkbox"> Indian</label>
+              <label><input type="checkbox"> Japanese</label>
+              <label><input type="checkbox"> Western</label>
+            </div>
+          </div>
+
+          <div class="dropdown-item">
+            <button class="dropdown-btn-pill">Price ▾</button>
+            <div class="dropdown-menu">
+              <label><input type="checkbox"> Budget ($)</label>
+              <label><input type="checkbox"> Moderate ($$)</label>
+              <label><input type="checkbox"> Expensive ($$$)</label>
+            </div>
+          </div>
+
+          <div class="dropdown-item">
+            <button class="dropdown-btn-pill">Dietary ▾</button>
+            <div class="dropdown-menu">
+              <label><input type="checkbox"> Healthy</label>
+              <label><input type="checkbox"> Halal</label>
+              <label><input type="checkbox"> Vegetarian</label>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+    
+    <section class="recommend-section"> 
+      
+      <div class="rec-container">
+
+        <div class="rec-card" data-id="kl-1" data-location="Kuala Lumpur" data-cuisine="Chinese" data-price="Budget">
+            <div class="rec-img-wrapper">
+                <img src="images/rec1.jpg" class="rec-img" alt="Yut Kee">
+                <span class="badge"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg> Verified</span>
+                <button class="heart-btn"><svg class="heart-icon empty" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg><svg class="heart-icon filled" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg></button>
+                <div class="quick-view-overlay"><button class="quick-view-btn">Quick View</button></div>
+            </div>
+            <div class="rec-content">
+                <div class="rec-header"><h3>Restoran Yut Kee</h3><span class="rating"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg> 4.6</span></div>
+                <div class="meta-row">
+                    <span class="meta-item">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="#6c757d"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                        Kuala Lumpur
+                    </span>
+                    <span class="meta-divider">•</span>
+                    <span class="meta-item">Hainanese</span>
+                </div>
+                <p class="desc">Legendary kopitiam serving authentic Hainanese chicken chop and roti babi since 1928.</p>
+                <div class="price-row"><span class="price">RM 15-25</span><button class="details-btn">View Details</button></div>
+            </div>
+        </div>
+
+        <div class="rec-card" data-id="kl-2" data-location="Kuala Lumpur" data-cuisine="Malay" data-price="Moderate">
+            <div class="rec-img-wrapper">
+                <img src="images/rec2.jpg" class="rec-img" alt="Village Park">
+                <span class="badge"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg> Verified</span>
+                <button class="heart-btn"><svg class="heart-icon empty" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg><svg class="heart-icon filled" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg></button>
+                <div class="quick-view-overlay"><button class="quick-view-btn">Quick View</button></div>
+            </div>
+            <div class="rec-content">
+                <div class="rec-header"><h3>Village Park Nasi Lemak</h3><span class="rating"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg> 4.8</span></div>
+                <div class="meta-row">
+                    <span class="meta-item"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="#6c757d"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg> Kuala Lumpur</span>
+                    <span class="meta-divider">•</span>
+                    <span class="meta-item">Malay</span>
+                </div>
+                <p class="desc">Famous for its crispy fried chicken and fragrant Nasi Lemak. A must-visit spot in KL.</p>
+                <div class="price-row"><span class="price">RM 12-20</span><button class="details-btn">View Details</button></div>
+            </div>
+        </div>
+
+        <div class="rec-card" data-id="kl-3" data-location="Kuala Lumpur" data-cuisine="Chinese" data-price="Moderate">
+            <div class="rec-img-wrapper">
+                <img src="images/rec3.jpg" class="rec-img" alt="Hakka Restaurant">
+                <span class="badge"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg> Verified</span>
+                <button class="heart-btn"><svg class="heart-icon empty" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg><svg class="heart-icon filled" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg></button>
+                <div class="quick-view-overlay"><button class="quick-view-btn">Quick View</button></div>
+            </div>
+            <div class="rec-content">
+                <div class="rec-header"><h3>Hakka Restaurant</h3><span class="rating"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg> 4.5</span></div>
+                <div class="meta-row">
+                    <span class="meta-item"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="#6c757d"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg> Kuala Lumpur</span>
+                    <span class="meta-divider">•</span>
+                    <span class="meta-item">Chinese</span>
+                </div>
+                <p class="desc">Authentic Hakka cuisine served in a spacious setting. Known for their steam boat.</p>
+                <div class="price-row"><span class="price">RM 30-60</span><button class="details-btn">View Details</button></div>
+            </div>
+        </div>
+
+        <div class="rec-card" data-id="kl-4" data-location="Kuala Lumpur" data-cuisine="Indian" data-price="Expensive">
+            <div class="rec-img-wrapper">
+                <img src="images/rec4.jpg" class="rec-img" alt="Bombay Palace">
+                <span class="badge"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg> Verified</span>
+                <button class="heart-btn"><svg class="heart-icon empty" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg><svg class="heart-icon filled" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg></button>
+                <div class="quick-view-overlay"><button class="quick-view-btn">Quick View</button></div>
+            </div>
+            <div class="rec-content">
+                <div class="rec-header"><h3>Bombay Palace</h3><span class="rating"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg> 4.7</span></div>
+                <div class="meta-row">
+                    <span class="meta-item"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="#6c757d"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg> Kuala Lumpur</span>
+                    <span class="meta-divider">•</span>
+                    <span class="meta-item">Indian</span>
+                </div>
+                <p class="desc">Award-winning North Indian fine dining. Elegant ambiance and rich flavors.</p>
+                <div class="price-row"><span class="price">RM 50-100</span><button class="details-btn">View Details</button></div>
+            </div>
+        </div>
+
+        <div class="rec-card" data-id="kl-5" data-location="Kuala Lumpur" data-cuisine="Western" data-price="Expensive">
+            <div class="rec-img-wrapper">
+                <img src="images/rec5.jpg" class="rec-img" alt="Troika Sky Dining">
+                <span class="badge"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg> Verified</span>
+                <button class="heart-btn"><svg class="heart-icon empty" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg><svg class="heart-icon filled" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg></button>
+                <div class="quick-view-overlay"><button class="quick-view-btn">Quick View</button></div>
+            </div>
+            <div class="rec-content">
+                <div class="rec-header"><h3>Troika Sky Dining</h3><span class="rating"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg> 4.9</span></div>
+                <div class="meta-row">
+                    <span class="meta-item"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="#6c757d"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg> Kuala Lumpur</span>
+                    <span class="meta-divider">•</span>
+                    <span class="meta-item">Western</span>
+                </div>
+                <p class="desc">Breathtaking views of KLCC coupled with exquisite Western and fusion cuisine.</p>
+                <div class="price-row"><span class="price">RM 100+</span><button class="details-btn">View Details</button></div>
+            </div>
+        </div>
+
+        <div class="rec-card" data-id="pj-1" data-location="Petaling Jaya" data-cuisine="Malay" data-price="Budget">
+            <div class="rec-img-wrapper">
+                <img src="images/rec6.jpg" class="rec-img" alt="Nasi Lemak Bumbung">
+                <span class="badge"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg> Verified</span>
+                <button class="heart-btn"><svg class="heart-icon empty" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg><svg class="heart-icon filled" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg></button>
+                <div class="quick-view-overlay"><button class="quick-view-btn">Quick View</button></div>
+            </div>
+            <div class="rec-content">
+                <div class="rec-header"><h3>Nasi Lemak Bumbung</h3><span class="rating"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg> 4.7</span></div>
+                <div class="meta-row">
+                    <span class="meta-item"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="#6c757d"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg> Petaling Jaya</span>
+                    <span class="meta-divider">•</span>
+                    <span class="meta-item">Malay</span>
+                </div>
+                <p class="desc">Famous back-alley Nasi Lemak in PJ Sea Park. Known for fast service and great taste.</p>
+                <div class="price-row"><span class="price">RM 6-12</span><button class="details-btn">View Details</button></div>
+            </div>
+        </div>
+
+        <div class="rec-card" data-id="pj-2" data-location="Petaling Jaya" data-cuisine="Western" data-price="Expensive">
+            <div class="rec-img-wrapper">
+                <img src="images/rec7.jpg" class="rec-img" alt="Gooddam">
+                <span class="badge"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg> Verified</span>
+                <button class="heart-btn"><svg class="heart-icon empty" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg><svg class="heart-icon filled" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg></button>
+                <div class="quick-view-overlay"><button class="quick-view-btn">Quick View</button></div>
+            </div>
+            <div class="rec-content">
+                <div class="rec-header"><h3>Gooddam</h3><span class="rating"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg> 4.6</span></div>
+                <div class="meta-row">
+                    <span class="meta-item"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="#6c757d"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg> Petaling Jaya</span>
+                    <span class="meta-divider">•</span>
+                    <span class="meta-item">Italian</span>
+                </div>
+                <p class="desc">Modern Italian dining inspired by the region of Northern Italy.</p>
+                <div class="price-row"><span class="price">RM 80-150</span><button class="details-btn">View Details</button></div>
+            </div>
+        </div>
+
+        <div class="rec-card" data-id="pj-3" data-location="Petaling Jaya" data-cuisine="Japanese" data-price="Moderate">
+            <div class="rec-img-wrapper">
+                <img src="images/rec8.jpg" class="rec-img" alt="Nippori Bistro">
+                <span class="badge"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg> Verified</span>
+                <button class="heart-btn"><svg class="heart-icon empty" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg><svg class="heart-icon filled" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg></button>
+                <div class="quick-view-overlay"><button class="quick-view-btn">Quick View</button></div>
+            </div>
+            <div class="rec-content">
+                <div class="rec-header"><h3>Nippori Bistro</h3><span class="rating"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg> 4.5</span></div>
+                <div class="meta-row">
+                    <span class="meta-item"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="#6c757d"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg> Petaling Jaya</span>
+                    <span class="meta-divider">•</span>
+                    <span class="meta-item">Japanese Fusion</span>
+                </div>
+                <p class="desc">A unique fusion of Japanese and Western cuisine in a British colonial setting.</p>
+                <div class="price-row"><span class="price">RM 40-80</span><button class="details-btn">View Details</button></div>
+            </div>
+        </div>
+
+        <div class="rec-card" data-id="pj-4" data-location="Petaling Jaya" data-cuisine="Indian" data-price="Budget">
+            <div class="rec-img-wrapper">
+                <img src="images/rec9.jpg" class="rec-img" alt="Sri Nirwana Maju">
+                <span class="badge"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg> Verified</span>
+                <button class="heart-btn"><svg class="heart-icon empty" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg><svg class="heart-icon filled" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg></button>
+                <div class="quick-view-overlay"><button class="quick-view-btn">Quick View</button></div>
+            </div>
+            <div class="rec-content">
+                <div class="rec-header"><h3>Sri Nirwana Maju</h3><span class="rating"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg> 4.6</span></div>
+                <div class="meta-row">
+                    <span class="meta-item"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="#6c757d"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg> Bangsar/PJ</span>
+                    <span class="meta-divider">•</span>
+                    <span class="meta-item">Indian</span>
+                </div>
+                <p class="desc">Best known for their authentic Banana Leaf Rice. Expect a queue!</p>
+                <div class="price-row"><span class="price">RM 15-25</span><button class="details-btn">View Details</button></div>
+            </div>
+        </div>
+
+        <div class="rec-card" data-id="pj-5" data-location="Petaling Jaya" data-cuisine="Chinese" data-price="Moderate">
+            <div class="rec-img-wrapper">
+                <img src="images/rec10.jpg" class="rec-img" alt="Fatty Crab">
+                <span class="badge"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg> Verified</span>
+                <button class="heart-btn"><svg class="heart-icon empty" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg><svg class="heart-icon filled" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg></button>
+                <div class="quick-view-overlay"><button class="quick-view-btn">Quick View</button></div>
+            </div>
+            <div class="rec-content">
+                <div class="rec-header"><h3>Fatty Crab</h3><span class="rating"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg> 4.5</span></div>
+                <div class="meta-row">
+                    <span class="meta-item"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="#6c757d"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg> Petaling Jaya</span>
+                    <span class="meta-divider">•</span>
+                    <span class="meta-item">Chinese</span>
+                </div>
+                <p class="desc">Iconic for their sweet and sour chili crabs and toast bread.</p>
+                <div class="price-row"><span class="price">RM 50-90</span><button class="details-btn">View Details</button></div>
+            </div>
+        </div>
+
+        <div class="rec-card" data-id="putra-1" data-location="Putrajaya" data-cuisine="Chinese" data-price="Moderate">
+            <div class="rec-img-wrapper">
+                <img src="images/rec11.jpg" class="rec-img" alt="Mohd Chan">
+                <span class="badge"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg> Verified</span>
+                <button class="heart-btn"><svg class="heart-icon empty" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg><svg class="heart-icon filled" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg></button>
+                <div class="quick-view-overlay"><button class="quick-view-btn">Quick View</button></div>
+            </div>
+            <div class="rec-content">
+                <div class="rec-header"><h3>Mohd Chan</h3><span class="rating"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg> 4.5</span></div>
+                <div class="meta-row">
+                    <span class="meta-item"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="#6c757d"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg> Putrajaya</span>
+                    <span class="meta-divider">•</span>
+                    <span class="meta-item">Chinese Muslim</span>
+                </div>
+                <p class="desc">Famous Chinese Muslim cuisine. Great for families looking for Halal dim sum.</p>
+                <div class="price-row"><span class="price">RM 20-40</span><button class="details-btn">View Details</button></div>
+            </div>
+        </div>
+
+        <div class="rec-card" data-id="putra-2" data-location="Putrajaya" data-cuisine="Western" data-price="Moderate">
+            <div class="rec-img-wrapper">
+                <img src="images/rec12.jpg" class="rec-img" alt="Padi House">
+                <span class="badge"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg> Verified</span>
+                <button class="heart-btn"><svg class="heart-icon empty" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg><svg class="heart-icon filled" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg></button>
+                <div class="quick-view-overlay"><button class="quick-view-btn">Quick View</button></div>
+            </div>
+            <div class="rec-content">
+                <div class="rec-header"><h3>Padi House</h3><span class="rating"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg> 4.4</span></div>
+                <div class="meta-row">
+                    <span class="meta-item"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="#6c757d"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg> Putrajaya</span>
+                    <span class="meta-divider">•</span>
+                    <span class="meta-item">Fusion</span>
+                </div>
+                <p class="desc">Cozy environment serving a mix of Western and local fusion dishes.</p>
+                <div class="price-row"><span class="price">RM 25-50</span><button class="details-btn">View Details</button></div>
+            </div>
+        </div>
+
+        <div class="rec-card" data-id="putra-3" data-location="Putrajaya" data-cuisine="Malay" data-price="Budget">
+            <div class="rec-img-wrapper">
+                <img src="images/rec13.jpg" class="rec-img" alt="Umai Cafe">
+                <span class="badge"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg> Verified</span>
+                <button class="heart-btn"><svg class="heart-icon empty" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg><svg class="heart-icon filled" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg></button>
+                <div class="quick-view-overlay"><button class="quick-view-btn">Quick View</button></div>
+            </div>
+            <div class="rec-content">
+                <div class="rec-header"><h3>Umai Cafe</h3><span class="rating"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg> 4.6</span></div>
+                <div class="meta-row">
+                    <span class="meta-item"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="#6c757d"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg> Putrajaya</span>
+                    <span class="meta-divider">•</span>
+                    <span class="meta-item">Local</span>
+                </div>
+                <p class="desc">Located by the lake, offering scenic views and authentic local breakfast choices.</p>
+                <div class="price-row"><span class="price">RM 10-20</span><button class="details-btn">View Details</button></div>
+            </div>
+        </div>
+
+        <div class="rec-card" data-id="putra-4" data-location="Putrajaya" data-cuisine="Western" data-price="Moderate">
+            <div class="rec-img-wrapper">
+                <img src="images/rec14.jpg" class="rec-img" alt="Mios Kitchen">
+                <span class="badge"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg> Verified</span>
+                <button class="heart-btn"><svg class="heart-icon empty" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg><svg class="heart-icon filled" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg></button>
+                <div class="quick-view-overlay"><button class="quick-view-btn">Quick View</button></div>
+            </div>
+            <div class="rec-content">
+                <div class="rec-header"><h3>Mios Kitchen</h3><span class="rating"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg> 4.3</span></div>
+                <div class="meta-row">
+                    <span class="meta-item"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="#6c757d"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg> Putrajaya</span>
+                    <span class="meta-divider">•</span>
+                    <span class="meta-item">Western</span>
+                </div>
+                <p class="desc">Known for their generous portions of Chicken Chop and Spaghetti at affordable prices.</p>
+                <div class="price-row"><span class="price">RM 15-30</span><button class="details-btn">View Details</button></div>
+            </div>
+        </div>
+
+        <div class="rec-card" data-id="putra-5" data-location="Putrajaya" data-cuisine="Japanese" data-price="Moderate">
+            <div class="rec-img-wrapper">
+                <img src="images/rec15.jpg" class="rec-img" alt="Suki-Ya">
+                <span class="badge"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg> Verified</span>
+                <button class="heart-btn"><svg class="heart-icon empty" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg><svg class="heart-icon filled" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg></button>
+                <div class="quick-view-overlay"><button class="quick-view-btn">Quick View</button></div>
+            </div>
+            <div class="rec-content">
+                <div class="rec-header"><h3>Suki-Ya</h3><span class="rating"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg> 4.2</span></div>
+                <div class="meta-row">
+                    <span class="meta-item"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="#6c757d"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg> Putrajaya</span>
+                    <span class="meta-divider">•</span>
+                    <span class="meta-item">Japanese</span>
+                </div>
+                <p class="desc">All-you-can-eat Japanese Sukiyaki and Shabu-shabu. A favorite for group gatherings.</p>
+                <div class="price-row"><span class="price">RM 40-60</span><button class="details-btn">View Details</button></div>
+            </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+  
+  <footer class="footer" id="contact">
+  <div class="footer-container">
+    
+    <div class="footer-col footer-brand">
+      <h3>FoodFave</h3>
+      <p>Discover Malaysia's best handpicked food and beverage spots. Verified recommendations from Xiaohongshu with Google Reviews proof for authentic dining experiences.</p>
+      <div class="social-links">
+        <a href="#" class="social-icon" aria-label="Facebook">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z"/></svg>
+        </a>
+        <a href="#" class="social-icon" aria-label="Instagram">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+        </a>
+        <a href="#" class="social-icon" aria-label="X">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="footer-col footer-links">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="About.html">About Us</a></li>
+        <li><a href="recommendations.html">Recommendations</a></li>
+        <li><a href="Contact.html">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col footer-contact">
+      <h4>Contact</h4>
+      <div class="contact-item">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M0 3v18h24v-18h-24zm21.518 2l-9.518 7.713-9.518-7.713h19.036zm-19.518 14v-11.817l10 8.104 10-8.104v11.817h-20z"/></svg>
+        <span>hello@foodfave.com</span>
+      </div>
+      <div class="contact-item">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 0c-4.198 0-8 3.403-8 7.602 0 4.198 3.469 9.21 8 16.398 4.531-7.188 8-12.2 8-16.398 0-4.199-3.801-7.602-8-7.602zm0 11c-1.657 0-3-1.343-3-3s1.343-3 3-3 3 1.343 3 3-1.343 3-3 3z"/></svg>
+        <span>Malaysia</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <span>© 2024 FoodFave. All rights reserved.</span>
+    <span>Website Builder</span>
+  </div>
+</footer>
+
+<div id="rec-modal" class="modal-overlay">
+    <div class="modal-content">
+        <button class="modal-close-btn" onclick="closeModal()">&times;</button>
+        
+        <div class="modal-body">
+            <div class="modal-img-wrapper">
+                <img id="m-img" src="" alt="Food Image">
+                <div class="modal-badge">Verified</div>
+            </div>
+
+            <div class="modal-info">
+                <div class="modal-header-row">
+                    <h2 id="m-title">Restaurant Name</h2>
+                    <span class="modal-rating">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="#f39c12"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        <span id="m-rating">0.0</span>
+                    </span>
+                </div>
+
+                <div class="modal-tags" id="m-tags">
+                    </div>
+
+                <p id="m-desc" class="modal-desc">Description goes here...</p>
+
+                <hr class="modal-divider">
+
+                <div class="modal-detail-item">
+                    <span class="detail-icon">🍽️</span>
+                    <div>
+                        <span class="detail-label">Must Try Dish</span>
+                        <div id="m-dish" class="detail-text">Dish Name</div>
+                    </div>
+                </div>
+
+                <div class="modal-detail-item">
+                    <span class="detail-icon">🕒</span>
+                    <div>
+                        <span class="detail-label">Opening Hours</span>
+                        <div id="m-hours" class="detail-text">10:00 AM - 10:00 PM</div>
+                    </div>
+                </div>
+
+                <div class="modal-detail-item">
+                    <span class="detail-icon">📍</span>
+                    <div style="flex:1;">
+                        <span class="detail-label">Address</span>
+                        <div id="m-address" class="detail-text">Address line goes here...</div>
+                    </div>
+                    <button class="action-btn copy-btn" onclick="copyAddress()" title="Copy Address">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+                    </button>
+                </div>
+
+                <button class="share-full-btn" onclick="shareRestaurant()">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line></svg>
+                    Share with Friends
+                </button>
+
+            </div>
+        </div>
+    </div>
+</div>
+  <script src="script.js"></script>
+</body>
+</html>
